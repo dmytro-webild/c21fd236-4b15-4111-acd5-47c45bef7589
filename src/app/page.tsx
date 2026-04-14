@@ -65,7 +65,7 @@ export default function LandingPage() {
       ]}
       buttons={[
         {
-          text: "Shop Now",          href: "#products"},
+          text: "Shop The Collection",          href: "#products"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/skincare-essentials-towel-mirrored-tray_23-2152029120.jpg"
       imageAlt="Premium skincare product display"
